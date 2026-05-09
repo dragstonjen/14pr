@@ -1,0 +1,6 @@
+@Prac14_HostAddress = http://localhost:5233
+
+GET {{Prac14_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
